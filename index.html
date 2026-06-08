@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lost & Found</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">
+<h1>Lost & Found Daejeon</h1>
+</div>
+
+<div class="grid">
+<div class="panel">
+<h2>등록</h2>
+<input id="title" placeholder="제목">
+<select id="category">
+<option>전자기기</option><option>의류</option>
+<option>가방</option><option>지갑</option><option>기타</option>
+</select>
+
+<select id="region">
+<option>동구</option>
+<option>중구</option>
+<option>서구</option>
+<option>유성구</option>
+<option>대덕구</option>
+</select>
+
+<textarea id="description" placeholder="설명"></textarea>
+<input id="image" type="file">
+<button onclick="savePost()">등록</button>
+</div>
+
+<div id="posts"></div>
+</div>
+
+<div id="chatModal" class="modal">
+<div class="chatbox">
+<h3>채팅</h3>
+<div id="messages"></div>
+<input id="chatUser" placeholder="이름">
+<input id="chatInput" placeholder="메시지">
+<button onclick="sendMessage()">전송</button>
+</div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

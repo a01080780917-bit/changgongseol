@@ -1,0 +1,12 @@
+
+body{margin:0;background:#f4f7fb;font-family:Inter,sans-serif}
+.topbar{background:white;padding:20px;box-shadow:0 2px 20px rgba(0,0,0,.08)}
+.grid{display:grid;grid-template-columns:350px 1fr;gap:20px;padding:20px}
+.panel,.card,.chatbox{background:white;border-radius:24px;padding:20px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+#posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+img{width:100%;border-radius:16px}
+input,select,textarea,button{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:1px solid #ddd}
+button{cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5)}
+.chatbox{width:500px;margin:50px auto}
+#messages{height:250px;overflow:auto}
